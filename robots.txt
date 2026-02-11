@@ -1,0 +1,16 @@
+User-agent: *
+Allow: /
+
+# Sitemap Location
+Sitemap: https://okwinblurf.com/sitemap.xml
+
+# Block access to specific directories (if any)
+Disallow: /css/
+Disallow: /js/
+Disallow: /images/
+
+# Allow all search engines to crawl the main pages
+Allow: /privacy-policy/
+Allow: /terms-of-services/
+Allow: /disclaimer/
+Allow: /contact-us/
